@@ -8,28 +8,28 @@
       <text x="30" y="40" fill="url(#grad2)" font-size="20" font-weight="bold" letter-spacing="1">💻 Top Languages</text>
       
         <text x="30" y="82" fill="#ffffff" font-size="13" font-weight="500">Jupyter Notebook</text>
-        <text x="120" y="82" fill="#888888" font-size="11">87.0%</text>
+        <text x="120" y="82" fill="#888888" font-size="11">85.3%</text>
         <rect x="170" y="72" width="200" height="10" rx="5" fill="#222222" />
         <rect x="170" y="72" width="200" height="10" rx="5" fill="#DA5B0B" />
       
         <text x="30" y="107" fill="#ffffff" font-size="13" font-weight="500">TypeScript</text>
-        <text x="120" y="107" fill="#888888" font-size="11">5.9%</text>
+        <text x="120" y="107" fill="#888888" font-size="11">5.8%</text>
         <rect x="170" y="97" width="200" height="10" rx="5" fill="#222222" />
         <rect x="170" y="97" width="13.634456720655633" height="10" rx="5" fill="#3178c6" />
       
         <text x="30" y="132" fill="#ffffff" font-size="13" font-weight="500">Python</text>
-        <text x="120" y="132" fill="#888888" font-size="11">2.9%</text>
+        <text x="120" y="132" fill="#888888" font-size="11">4.3%</text>
         <rect x="170" y="122" width="200" height="10" rx="5" fill="#222222" />
-        <rect x="170" y="122" width="6.7162007444506555" height="10" rx="5" fill="#3572A5" />
+        <rect x="170" y="122" width="9.96897385277723" height="10" rx="5" fill="#3572A5" />
       
         <text x="30" y="157" fill="#ffffff" font-size="13" font-weight="500">HTML</text>
-        <text x="120" y="157" fill="#888888" font-size="11">1.9%</text>
+        <text x="120" y="157" fill="#888888" font-size="11">2.0%</text>
         <rect x="170" y="147" width="200" height="10" rx="5" fill="#222222" />
-        <rect x="170" y="147" width="4.38869871858258" height="10" rx="5" fill="#e34c26" />
+        <rect x="170" y="147" width="4.605365226874174" height="10" rx="5" fill="#e34c26" />
       
         <text x="30" y="182" fill="#ffffff" font-size="13" font-weight="500">JavaScript</text>
-        <text x="120" y="182" fill="#888888" font-size="11">1.4%</text>
+        <text x="120" y="182" fill="#888888" font-size="11">1.8%</text>
         <rect x="170" y="172" width="200" height="10" rx="5" fill="#222222" />
-        <rect x="170" y="172" width="3.2164660148575894" height="10" rx="5" fill="#f1e05a" />
+        <rect x="170" y="172" width="4.178768639138821" height="10" rx="5" fill="#f1e05a" />
       
     </svg>
