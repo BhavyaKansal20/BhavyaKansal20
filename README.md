@@ -44,7 +44,7 @@ I build AI systems that actually ship — not just models, but complete producti
 
 <p align="center">
   <a href="https://bhavyakansal.dev"><img src="favicon.png" width="52"/></a>
-  <a href="www.linkedin.com/in/kansal20"><img src="https://img.icons8.com/fluency/96/linkedin.png" width="52"/></a>
+  <a href="https://www.linkedin.com/in/kansal20"><img src="https://img.icons8.com/fluency/96/linkedin.png" width="52"/></a>
   <a href="https://instagram.com/_kansal20"><img src="https://img.icons8.com/fluency/96/instagram-new.png" width="52"/></a>
   <a href="mailto:kansalbhavya27@gmail.com"><img src="https://img.icons8.com/fluency/96/gmail-new.png" width="52"/></a>
 </p>
