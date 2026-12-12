@@ -4,7 +4,7 @@
 
 <img src="./name.svg" alt="Hi there, I am Bhavya Kansal" height="110" />
 
-**AI/ML Dev & Researcher &nbsp;·&nbsp; Deep Tech Innovator &nbsp;·&nbsp; AI Systems Architect**
+**FOUNDER - MULTIMODEX AI | MULTIDISCIPLINARY AI RESEARCHER & DEVELOPER &nbsp;·&nbsp; GEN AI & ROBOTICS 🤖🦾 &nbsp;·&nbsp; LLMs & AGENTIC FRAMEWORKS**
 
 I build AI systems that actually ship — not just models, but complete production-ready intelligence pipelines 🚀.
 
